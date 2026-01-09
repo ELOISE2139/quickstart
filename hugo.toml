@@ -1,0 +1,4 @@
+baseURL = "http://localhost:1313/"
+languageCode = "fr-fr"
+title = "Site Hugo"
+theme = "ananke"
